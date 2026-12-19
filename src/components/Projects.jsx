@@ -16,10 +16,10 @@ export default function Projects() {
   });
 
   return (
-    <section id="projects" className="py-24 relative border-t border-white/[0.03] bg-[#090d16]/40 overflow-hidden">
+    <section id="projects" className="py-24 relative border-t border-white/[0.03] bg-[#090d16]/40 overflow-hidden font-sans">
       
-      {/* Background glow */}
-      <div className="absolute top-1/2 left-0 w-80 h-80 bg-cyan-500/5 blur-[120px] pointer-events-none -z-10" />
+      {/* Subtle Background Atmosphere */}
+      <div className="absolute top-1/2 left-0 w-96 h-96 bg-indigo-500/[0.03] blur-[140px] pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -32,7 +32,7 @@ export default function Projects() {
           className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6"
         >
           <div className="space-y-2">
-            <span className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+            <span className="text-xs font-semibold uppercase tracking-wider text-indigo-400">
               03. Selected Work
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
@@ -43,7 +43,7 @@ export default function Projects() {
             </p>
           </div>
 
-          {/* Category Filter - Shared Layout Tab */}
+          {/* Category Filter - Dual Tone Active Tab */}
           <div className="flex flex-wrap items-center gap-2">
             {categories.map((cat) => {
               const isActive = selectedCategory === cat;
@@ -52,13 +52,13 @@ export default function Projects() {
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
                   className={`relative px-3.5 py-1.5 rounded-[6px] text-xs font-medium transition-colors z-10 ${
-                    isActive ? 'text-cyan-300' : 'text-slate-400 hover:text-slate-200'
+                    isActive ? 'text-indigo-200 font-semibold' : 'text-slate-400 hover:text-slate-200'
                   }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="activeProjectTab"
-                      className="absolute inset-0 rounded-[6px] bg-cyan-500/20 border border-cyan-500/40 shadow-sm -z-10"
+                      className="absolute inset-0 rounded-[6px] bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 border border-indigo-500/40 shadow-sm -z-10"
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                     />
                   )}
@@ -81,7 +81,7 @@ export default function Projects() {
                 exit={{ opacity: 0, scale: 0.95 }}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.25, ease: 'easeOut' }}
-                className="flex flex-col rounded-xl bg-slate-900/60 border border-white/10 hover:border-cyan-500/30 transition-colors overflow-hidden group shadow-lg"
+                className="flex flex-col rounded-xl bg-slate-900/60 border border-white/10 hover:border-indigo-500/40 transition-colors overflow-hidden group shadow-lg"
               >
                 
                 {/* Card Image Banner with Smooth Parallax Hover */}
@@ -98,7 +98,7 @@ export default function Projects() {
                   
                   {/* Category & Featured Badge */}
                   <div className="absolute top-3 left-3 flex items-center gap-2">
-                    <span className="px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-900/90 backdrop-blur-md text-cyan-300 border border-white/10">
+                    <span className="px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-900/90 backdrop-blur-md text-indigo-300 border border-white/10">
                       {project.category}
                     </span>
                     {project.featured && (
@@ -113,7 +113,7 @@ export default function Projects() {
                 <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                   
                   <div className="space-y-2">
-                    <h3 className="text-base font-bold text-white group-hover:text-cyan-300 transition-colors line-clamp-1">
+                    <h3 className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors line-clamp-1">
                       {project.title}
                     </h3>
                     <p className="text-xs text-slate-300 leading-relaxed line-clamp-2">
@@ -144,7 +144,7 @@ export default function Projects() {
                       whileHover={{ x: 2 }}
                       whileTap={{ scale: 0.96 }}
                       onClick={() => setActiveModalProject(project)}
-                      className="inline-flex items-center gap-1.5 text-xs text-cyan-400 hover:text-cyan-300 py-1 font-semibold transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:text-indigo-300 py-1 font-semibold transition-colors"
                     >
                       <Info className="w-3.5 h-3.5" />
                       <span>Case Study</span>

@@ -24,7 +24,7 @@ export default function ProjectModal({ project, onClose }) {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.2 }}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md font-sans"
       onClick={onClose}
     >
       
@@ -34,14 +34,14 @@ export default function ProjectModal({ project, onClose }) {
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.94, y: 12 }}
         transition={{ type: 'spring', stiffness: 320, damping: 28 }}
-        className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-xl bg-[#0d1322] border border-white/15 shadow-2xl shadow-cyan-950/40 text-slate-200"
+        className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-xl bg-[#0d1322] border border-white/15 shadow-2xl shadow-indigo-950/40 text-slate-200"
         onClick={(e) => e.stopPropagation()}
       >
         
         {/* Header Bar */}
         <div className="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-[#090d16]/95 backdrop-blur-md border-b border-white/10">
           <div className="flex items-center gap-2.5">
-            <span className="px-2.5 py-1 rounded-md text-xs font-semibold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+            <span className="px-2.5 py-1 rounded-md text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
               {project.category}
             </span>
             <h3 className="text-sm font-bold text-white truncate max-w-sm sm:max-w-md">
@@ -82,7 +82,7 @@ export default function ProjectModal({ project, onClose }) {
             {project.tags.map((t, idx) => (
               <span
                 key={idx}
-                className="px-3 py-1 rounded-md text-xs font-medium bg-slate-800 text-cyan-300 border border-white/5"
+                className="px-3 py-1 rounded-md text-xs font-medium bg-slate-800 text-slate-200 border border-white/5"
               >
                 {t}
               </span>
@@ -113,8 +113,8 @@ export default function ProjectModal({ project, onClose }) {
           </div>
 
           {/* Architecture Notes */}
-          <div className="p-5 rounded-lg bg-cyan-950/20 border border-cyan-500/20 space-y-2">
-            <div className="flex items-center gap-1.5 text-xs font-bold text-cyan-300 uppercase tracking-wide">
+          <div className="p-5 rounded-lg bg-indigo-950/25 border border-indigo-500/25 space-y-2">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-indigo-300 uppercase tracking-wide">
               <Layers className="w-4 h-4" />
               <span>System &amp; Architecture Notes</span>
             </div>
@@ -147,7 +147,7 @@ export default function ProjectModal({ project, onClose }) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-semibold shadow-md shadow-cyan-500/20 transition-all"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[6px] bg-gradient-to-r from-cyan-500 to-indigo-500 hover:from-cyan-400 hover:to-indigo-400 text-slate-950 text-xs font-semibold shadow-md shadow-cyan-500/20 transition-all"
               >
                 <span>Launch Live Application</span>
                 <ExternalLink className="w-4 h-4" />

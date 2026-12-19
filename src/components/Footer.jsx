@@ -8,14 +8,14 @@ export default function Footer() {
   };
 
   return (
-    <footer className="py-14 border-t border-white/[0.03] bg-[#060a12] text-slate-400 text-xs">
+    <footer className="py-14 border-t border-white/[0.03] bg-[#060a12] text-slate-400 text-xs font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           
           {/* Brand */}
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400">
+            <div className="w-8 h-8 rounded-lg bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
               <Code2 className="w-4 h-4" />
             </div>
             <div>
@@ -30,7 +30,7 @@ export default function Footer() {
               href={personalInfo.links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 rounded-[6px] bg-slate-900 hover:text-white border border-white/5 hover:border-white/20 transition-colors"
+              className="p-2 rounded-[6px] bg-slate-900 text-slate-400 hover:text-white border border-white/5 hover:border-white/20 transition-colors"
               aria-label="GitHub"
             >
               <Github className="w-4 h-4" />
@@ -39,14 +39,14 @@ export default function Footer() {
               href={personalInfo.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 rounded-[6px] bg-slate-900 hover:text-cyan-400 border border-white/5 hover:border-white/20 transition-colors"
+              className="p-2 rounded-[6px] bg-slate-900 text-slate-400 hover:text-indigo-300 border border-white/5 hover:border-white/20 transition-colors"
               aria-label="LinkedIn"
             >
               <Linkedin className="w-4 h-4" />
             </a>
             <a
               href={`mailto:${personalInfo.email}`}
-              className="p-2 rounded-[6px] bg-slate-900 hover:text-cyan-400 border border-white/5 hover:border-white/20 transition-colors"
+              className="p-2 rounded-[6px] bg-slate-900 text-slate-400 hover:text-cyan-300 border border-white/5 hover:border-white/20 transition-colors"
               aria-label="Email"
             >
               <Mail className="w-4 h-4" />
@@ -59,7 +59,7 @@ export default function Footer() {
             className="flex items-center gap-1.5 px-3.5 py-2 rounded-[6px] bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-white/10 transition-colors text-xs font-semibold"
           >
             <span>Back to top</span>
-            <ArrowUp className="w-3.5 h-3.5 text-cyan-400" />
+            <ArrowUp className="w-3.5 h-3.5 text-indigo-400" />
           </button>
 
         </div>

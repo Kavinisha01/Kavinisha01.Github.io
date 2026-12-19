@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-24 relative border-t border-white/[0.03] overflow-hidden">
+    <section id="experience" className="py-24 relative border-t border-white/[0.03] overflow-hidden font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -17,7 +17,7 @@ export default function Experience() {
           className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6"
         >
           <div className="space-y-2">
-            <span className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+            <span className="text-xs font-semibold uppercase tracking-wider text-indigo-400">
               05. Journey
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
@@ -43,18 +43,18 @@ export default function Experience() {
                 className="relative pl-6 sm:pl-8 group"
               >
                 
-                {/* Timeline Dot with Subtle Pulse on First */}
+                {/* Timeline Dot with Subtle Dual-Tone Pulse on First */}
                 <div className={`absolute -left-[9px] top-2 w-4 h-4 rounded-full border-2 transition-colors ${
                   idx === 0
-                    ? 'bg-cyan-500 border-cyan-300 shadow-md shadow-cyan-500/50'
-                    : 'bg-slate-900 border-slate-600 group-hover:border-cyan-400'
+                    ? 'bg-gradient-to-r from-cyan-400 to-indigo-500 border-cyan-200 shadow-md shadow-indigo-500/50'
+                    : 'bg-slate-900 border-slate-600 group-hover:border-indigo-400'
                 }`} />
 
                 {/* Timeline Card */}
                 <motion.div
                   whileHover={{ y: -3 }}
                   transition={{ duration: 0.2, ease: 'easeOut' }}
-                  className="p-6 sm:p-7 rounded-xl bg-slate-900/60 border border-white/10 hover:border-cyan-500/30 transition-colors space-y-4"
+                  className="p-6 sm:p-7 rounded-xl bg-slate-900/60 border border-white/10 hover:border-indigo-500/30 transition-colors space-y-4"
                 >
                   
                   {/* Top Bar: Role & Period */}
@@ -62,15 +62,15 @@ export default function Experience() {
                     <div>
                       <div className="flex items-center gap-2">
                         {isEducation ? (
-                          <GraduationCap className="w-5 h-5 text-cyan-400" />
+                          <GraduationCap className="w-5 h-5 text-indigo-400" />
                         ) : (
-                          <Briefcase className="w-5 h-5 text-cyan-400" />
+                          <Briefcase className="w-5 h-5 text-indigo-400" />
                         )}
-                        <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                        <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-indigo-300 transition-colors">
                           {item.role}
                         </h3>
                       </div>
-                      <p className="text-xs text-cyan-400 font-semibold mt-1">
+                      <p className="text-xs text-indigo-400 font-semibold mt-1">
                         {item.organization}
                       </p>
                     </div>
@@ -96,7 +96,7 @@ export default function Experience() {
                   <div className="space-y-2 pt-1">
                     {item.achievements.map((ach, aIdx) => (
                       <div key={aIdx} className="flex items-start gap-2.5 text-xs text-slate-300">
-                        <CheckCircle2 className="w-4 h-4 text-cyan-400 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
                         <span>{ach}</span>
                       </div>
                     ))}
@@ -107,7 +107,7 @@ export default function Experience() {
                     {item.tech.map((t, tIdx) => (
                       <span
                         key={tIdx}
-                        className="px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-slate-800 text-slate-400 border border-white/5"
+                        className="px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-slate-800 text-slate-300 border border-white/5 hover:text-indigo-300 transition-colors"
                       >
                         {t}
                       </span>
